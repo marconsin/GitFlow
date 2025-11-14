@@ -1,0 +1,166 @@
+/* login_simples.css: Estilos para Layout e Componentes */
+
+/* Importação da família de fontes Poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* Reset e Configuração de Fonte */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f9fc; /* Fundo suave */
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+/* -------------------- LAYOUT PRINCIPAL -------------------- */
+.tela-login {
+    display: flex;
+    min-height: 100vh;
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+    padding: 2rem;
+}
+
+.secao-formulario {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Card do Formulário (Container Principal) */
+.card-formulario {
+    width: 100%;
+    max-width: 420px; /* Largura máxima controlada */
+    padding: 2.5rem;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+/* -------------------- CABEÇALHO -------------------- */
+.cabecalho {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.logo-escola {
+    height: 4rem;
+    object-fit: contain;
+    margin-bottom: 0.5rem;
+}
+
+/* Título com Gradiente de Cor */
+.nome-escola {
+    font-size: 1.1rem;
+    font-weight: 600;
+    background: linear-gradient(45deg, #0b74cf, #9090ec);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-align: center;
+}
+
+/* -------------------- TÍTULO E INPUTS -------------------- */
+.titulo-principal {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+/* Gradiente para o Título Principal */
+.titulo-gradiente {
+    background: linear-gradient(10deg, #0b74cf, #7678f2);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.grupo-input {
+    margin-bottom: 1.25rem;
+}
+
+.grupo-input label {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.4rem;
+}
+
+/* Estilo do Campo de Input */
+.grupo-input input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Efeito de Foco no Input */
+.grupo-input input:focus {
+    outline: none;
+    border-color: #4299e1;
+    box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.3);
+}
+
+/* -------------------- BOTÃO E RODAPÉ -------------------- */
+
+.botao-acessar {
+    width: 100%;
+    padding: 1rem 1.2rem;
+    border: none;
+    border-radius: 0.5rem;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    /* Gradiente Principal do Botão */
+    background: linear-gradient(90deg, #0d7eb2, #7a8bf7);
+    box-shadow: 0 4px 10px rgba(13, 126, 178, 0.3);
+    margin-top: 1rem;
+}
+
+.botao-acessar:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.rodape-card {
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #718096;
+    padding-top: 1rem;
+    border-top: 1px solid #f0f0f0;
+}
+
+/* -------------------- RESPONSIVIDADE (Mobile) -------------------- */
+@media (max-width: 500px) {
+    .tela-login {
+        padding: 1rem;
+        align-items: flex-start; /* Alinha ao topo no mobile */
+        padding-top: 4rem;
+    }
+
+    .card-formulario {
+        padding: 1.5rem;
+        box-shadow: none; /* Remove sombra para telas pequenas */
+    }
+
+    .titulo-principal {
+        font-size: 1.8rem;
+        margin-bottom: 1.5rem;
+    }
+}

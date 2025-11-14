@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Feedback Discente</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+
+    <div class="tela-login">
+
+        <div class="secao-formulario">
+            
+            <div class="card-formulario">
+                
+                <header class="cabecalho">
+                    <img
+                        src="https://imgur.com/oGUfXtc.png"
+                        alt="Logo da Instituição"
+                        class="logo-escola"
+                    />
+                    <h1 class="nome-escola">Sistema de Feedback</h1>
+                </header>
+
+                <main>
+                    <h2 class="titulo-principal">
+                        <span class="titulo-gradiente">Acesso do Estudante</span>
+                    </h2>
+
+                    <form id="loginForm">
+                        <div class="grupo-input">
+                            <label for="codigo-estudante">Código do Estudante</label>
+                            <input
+                                type="text"
+                                id="codigo-estudante"
+                                name="codigo"
+                                placeholder="Digite seu código"
+                                required
+                            />
+                        </div>
+
+                        <div class="grupo-input">
+                            <label for="senha">Senha</label>
+                            <input
+                                type="password"
+                                id="senha"
+                                name="senha"
+                                placeholder="******"
+                                required
+                            />
+                        </div>
+
+                        <button type="submit" class="botao-acessar">
+                            Acessar
+                        </button>
+                    </form>
+                </main>
+
+                <footer class="rodape-card">
+                    <p>
+                        Em caso de dúvidas ou problemas de acesso, entre em contato com a administração.
+                    </p>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    </body>
+</html>
